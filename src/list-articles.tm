@@ -12,6 +12,10 @@
 
   <hrule>
 
+  <\notes-entry|curriculum-vitae.tm|Vita>
+    Things that happened to me, professionally \U last updated December 2026
+  </notes-entry|06 Dec 2026>
+
   <notes-entry|whats-new.tm|What's new|New and updated content on these
   pages, most recent first: writings, lecture notes, talks and papers.|18 Nov
   2026>
@@ -108,10 +112,6 @@
   literate documents can explain the relationships between programming
   languages, with a Scheme/C++ example and a proposal for the development of
   <TeXmacs>.|21 Oct 2026>
-
-  <\notes-entry|curriculum-vitae.tm|Vita>
-    Things that happened to me, professionally \U last updated September 2026
-  </notes-entry|19 Sep 2026>
 
   <notes-entry|research/research.tm|Research|Mathematics.|19 Sep 2026>
 

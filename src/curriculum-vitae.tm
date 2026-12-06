@@ -12,7 +12,7 @@
   <chapter*|Vita>
 
   <\notes-abstract>
-    Things that happened to me, professionally \U last updated September 2026
+    Things that happened to me, professionally \U last updated December 2026
   </notes-abstract>
 
   <\cv-body>
@@ -81,6 +81,9 @@
 
     <timeline|2022->Head of the Stochastic Analysis Group, Mathematical
     Institute, Oxford
+
+    <timeline|2022->Member of the Governing Board of the PhD program at
+    <hlink|GSSI|https://www.gssi.it>
 
     <timeline|2019\U2022>Member of the board of directors of the Hausdorff
     Center for Mathematics
