@@ -83,7 +83,10 @@
     Institute, Oxford
 
     <timeline|2022->Member of the Governing Board of the PhD program at
-    <hlink|GSSI|https://www.gssi.it>
+    <hlink|GSSI|https://www.gssi.it>, L'Aquila
+
+    <timeline|2024>Chair of the recruitment committee for the Titchmarsh
+    Fellowships in Mathematics, Oxford
 
     <timeline|2019\U2022>Member of the board of directors of the Hausdorff
     Center for Mathematics
