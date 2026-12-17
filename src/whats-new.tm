@@ -14,6 +14,12 @@
   <notes-abstract|New and updated content on these pages, most recent first: writings, lecture notes, talks and papers.>
 
   <\notes-news-item>
+    <with|font-series|bold|17 December 2026> \<cdot\> <with|font-shape|italic|page><next-line><with|font-series|bold|<notes-link|AI-generated proofs and their distillation|research/ai-proofs.tm>>
+
+    A collection of AI-generated proofs on Yang\UMills theory, the Ising and Anderson models and integrable quantum field theories, and of the efforts to check them, digest them and make them readable. It includes the Stochfieldsopedia, with Sarah-Jean Meyer, and my repository math-well.
+  </notes-news-item>
+
+  <\notes-news-item>
     <with|font-series|bold|18 November 2026> \<cdot\> <with|font-shape|italic|talk><next-line><with|font-series|bold|Stochastic observables and Wilson\UItô diffusions>
 
     Colloquium at Queen Mary University of London (<notes-store|slides|talk-qmul-wide-2026.pdf>). A Euclidean field observed through a noisy channel becomes a diffusion in the resolution, whose drift, the force, carries the whole interaction. Joint work with I.<nbsp>Bailleul and I.<nbsp>Chevyrev.

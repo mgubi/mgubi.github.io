@@ -18,15 +18,15 @@
   them, digest them and turn them into mathematics that people can read.|17
   Dec 2026>
 
+  <notes-entry|whats-new.tm|What's new|New and updated content on these
+  pages, most recent first: writings, lecture notes, talks and papers.|17 Dec
+  2026>
+
   <notes-entry|research/research.tm|Research|Mathematics.|17 Dec 2026>
 
   <\notes-entry|curriculum-vitae.tm|Vita>
     Things that happened to me, professionally \U last updated December 2026
   </notes-entry|06 Dec 2026>
-
-  <notes-entry|whats-new.tm|What's new|New and updated content on these
-  pages, most recent first: writings, lecture notes, talks and papers.|18 Nov
-  2026>
 
   <notes-entry|research/presentations.tm|Presentations|The things I have said
   in various places.|18 Nov 2026>

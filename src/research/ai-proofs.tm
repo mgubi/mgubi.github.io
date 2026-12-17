@@ -23,6 +23,12 @@
 
   Most of the manuscripts below are preliminary. The descriptions report what their authors claim and how they describe the state of verification; inclusion here is not an endorsement of correctness. On why this work of distillation matters, see the essay <notes-link|A living scientific record|../zettels/a-living-scientific-record.tm>.
 
+  <subsection*|Catalogue>
+
+  <\itemize>
+    <item><with|font-series|bold|<hlink|Probabilistic QFT Wiki|https://peterpaulovics.github.io/probabilistic-qft-wiki/>.> A collaborative catalogue, hosted by P.<nbsp>Paulovics, of AI-generated, Lean and partially digested proofs of results in lattice models and quantum field theory, with their status (<hlink|repository|https://github.com/peterpaulovics/probabilistic-qft-wiki>). It also aims to record who is working on which result and whom to contact. It covers many more results than this page, among them the XY model, nonlinear and hyperbolic sigma models, sine-Gordon and sinh-Gordon.
+  </itemize>
+
   <subsection*|Four-dimensional Yang\UMills theory>
 
   <\itemize>
@@ -31,6 +37,8 @@
     <item><with|font-series|bold|<hlink|Humanise Yang\UMills|https://github.com/hairer/humanise-yang-mills>.> A crowd-sourced project, hosted by M.<nbsp>Hairer, to turn the Lean formalisation of the pure Yang\UMills construction into a research monograph with detailed proofs, traceable to a fixed version of the formal source (<hlink|current manuscript|https://github.com/hairer/humanise-yang-mills/blob/main/manuscript/HumanizeYM_v3/monograph.pdf>). A line-by-line mathematical audit is still outstanding.
 
     <item><with|font-series|bold|<hlink|Yang\UMills informalization|https://github.com/scottnarmstrong/yang-mills-informalization>.> S.<nbsp>Armstrong's map of the same Lean proof, with an outline at several levels of detail and a manuscript written by AI agents from the Lean code. It supplied the initial dependency map of the previous project. An automatically generated <hlink|HTML version|https://mgubi.github.io/yang-mills-informalization/> is also available.
+
+    <item><with|font-series|bold|<hlink|Yang\UMills Wiki|https://yang-mills.wiki>.> T.<nbsp>Gunaratnam's interactive guide to four-dimensional Yang\UMills theory and to the structure of the existence proof, which grew out of the two previous projects. It has a dependency map, links to the Lean statements, a discussion forum and an AI integration, as it is meant to be read alongside an AI assistant. At present almost all pages are written by AI, and editors are sought to humanise them.
   </itemize>
 
   <subsection*|The Ising model>
