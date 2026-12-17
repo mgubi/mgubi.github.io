@@ -23,6 +23,14 @@
 
   Most of the manuscripts below are preliminary. The descriptions report what their authors claim and how they describe the state of verification; inclusion here is not an endorsement of correctness. On why this work of distillation matters, see the essay <notes-link|A living scientific record|../zettels/a-living-scientific-record.tm>.
 
+  <subsection*|Own projects>
+
+  <\itemize>
+    <item><with|font-series|bold|<hlink|Stochfieldsopedia|https://stochfields.github.io/stochfieldsopedia/>.> With S.-J.<nbsp>Meyer, part of StochFields: Euclidean field theories constructed in a unified stochastic framework, with the help of AI (<hlink|repository|https://github.com/stochfields/stochfieldsopedia>). The accounts cover fractional <math|\<Phi\><rsup|4>>, sine-Gordon, exponential and scalar Wilson\UFisher fields, long-range symplectic fermions and Abelian Higgs models. Each aims at complete proofs and states the scope of its results, and most come with separate audit and verification records. This is work in progress, and many accounts have not yet been completely reviewed.
+
+    <item><with|font-series|bold|<hlink|math-well|https://github.com/mgubi/math-well>.> A well for AI-generated mathematical results, each with its source, a PDF and a note on the status of the proofs. It currently contains a <hlink|study of the Coulomb polaron|https://github.com/mgubi/math-well/tree/main/polaron-brownian-control> through Brownian control (infinite-volume law, strong-coupling limit and effective mass) and a <hlink|construction of the KPZ fixed point|https://github.com/mgubi/math-well/tree/main/kpz-fixed-point> from stochastic Burgers observables, with nine companion notes. These are research drafts, not peer reviewed, and no complete human verification is claimed.
+  </itemize>
+
   <subsection*|Catalogue>
 
   <\itemize>
@@ -59,14 +67,6 @@
 
   <\itemize>
     <item><with|font-series|bold|<hlink|Humanize-Anderson|https://github.com/Humanize-Math/Humanize-Anderson/blob/main/README.md>.> Two manuscripts on the four-dimensional elliptic Anderson model, opened to public review in December 2026 by Y.<nbsp>Deng, H.<nbsp>Lü, T.<nbsp>Rosati, H.<nbsp>Shen, R.<nbsp>Zhu and X.<nbsp>Zhu. Part<nbsp>I claims Gaussian fluctuations of the Green kernel at fixed subcritical coupling; Part<nbsp>II claims a universal non-Gaussian limit in the critical window. The results and arguments were obtained by AI, and the initiators are still digesting and checking them. Lean sources are available for the main theorem of Part<nbsp>I, while the formalisation of Part<nbsp>II is in progress.
-  </itemize>
-
-  <subsection*|Own projects>
-
-  <\itemize>
-    <item><with|font-series|bold|<hlink|Stochfieldsopedia|https://stochfields.github.io/stochfieldsopedia/>.> With S.-J.<nbsp>Meyer, part of StochFields: Euclidean field theories constructed in a unified stochastic framework, with the help of AI (<hlink|repository|https://github.com/stochfields/stochfieldsopedia>). The accounts cover fractional <math|\<Phi\><rsup|4>>, sine-Gordon, exponential and scalar Wilson\UFisher fields, long-range symplectic fermions and Abelian Higgs models. Each aims at complete proofs and states the scope of its results, and most come with separate audit and verification records. This is work in progress, and many accounts have not yet been completely reviewed.
-
-    <item><with|font-series|bold|<hlink|math-well|https://github.com/mgubi/math-well>.> A well for AI-generated mathematical results, each with its source, a PDF and a note on the status of the proofs. It currently contains a <hlink|study of the Coulomb polaron|https://github.com/mgubi/math-well/tree/main/polaron-brownian-control> through Brownian control (infinite-volume law, strong-coupling limit and effective mass) and a <hlink|construction of the KPZ fixed point|https://github.com/mgubi/math-well/tree/main/kpz-fixed-point> from stochastic Burgers observables, with nine companion notes. These are research drafts, not peer reviewed, and no complete human verification is claimed.
   </itemize>
 </body>
 
