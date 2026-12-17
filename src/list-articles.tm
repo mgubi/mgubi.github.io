@@ -12,6 +12,14 @@
 
   <hrule>
 
+  <notes-entry|research/ai-proofs.tm|AI-generated proofs and their
+  distillation|A collection of AI-generated proofs in quantum field theory,
+  statistical mechanics and stochastic analysis, and of the efforts to check
+  them, digest them and turn them into mathematics that people can read.|17
+  Dec 2026>
+
+  <notes-entry|research/research.tm|Research|Mathematics.|17 Dec 2026>
+
   <\notes-entry|curriculum-vitae.tm|Vita>
     Things that happened to me, professionally \U last updated December 2026
   </notes-entry|06 Dec 2026>
@@ -112,8 +120,6 @@
   literate documents can explain the relationships between programming
   languages, with a Scheme/C++ example and a proposal for the development of
   <TeXmacs>.|21 Oct 2026>
-
-  <notes-entry|research/research.tm|Research|Mathematics.|19 Sep 2026>
 
   <notes-entry|teaching/seminar-rough-paths-ss22.tm|Seminar on rough paths|An
   introductory master seminar on Rough path theory, which has taken place in

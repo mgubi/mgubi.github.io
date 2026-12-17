@@ -17,7 +17,8 @@
 
   <notes-link|publications|publications.tm> \<cdot\>
   <notes-link|presentations|presentations.tm> \<cdot\>
-  <notes-link|events|events.tm> \<cdot\> <notes-link|people|people.tm><vspace|2fn>
+  <notes-link|events|events.tm> \<cdot\> <notes-link|people|people.tm>
+  \<cdot\> <notes-link|AI-generated proofs|ai-proofs.tm><vspace|2fn>
 
   My main area of research is stochastic analysis, especially in connection
   with questions in constructive quantum field theory. I develop tools and

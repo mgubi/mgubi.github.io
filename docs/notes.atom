@@ -3,7 +3,7 @@
   <title>Massimiliano Gubinelli - updates</title>
   <link rel="alternate" type="text/html" href="https://mgubi.org/"/>
   <link rel="self" type="application/atom+xml" href="https://mgubi.org/docs/notes.atom"/>
-  <updated>2026-12-06T10:08:48Z</updated>
+  <updated>2026-12-17T12:06:51Z</updated>
   <author>
     <name>Massimiliano Gubinelli</name>
     <uri>https://mgubi.org/</uri>
@@ -11,10 +11,29 @@
   <id>https://mgubi.github.io/docs/notes.atom</id>
   <icon>https://mgubi.org/resources/favicon-32x32.png</icon>
   <entry>
+    <title>AI-generated proofs and their distillation</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://mgubi.org/docs/research/ai-proofs.html"/>
+    <id>tag:mgubi.github.io,2023:research/ai-proofs.tm</id>
+    <updated>2026-12-17T12:06:51Z</updated>
+    <published>2026-12-17T12:06:51Z</published>
+    <summary>A collection of AI-generated proofs in quantum field theory,
+    statistical mechanics and stochastic analysis, and of the efforts to check
+    them, digest them and turn them into mathematics that people can
+    read.</summary>
+  </entry>
+  <entry>
+    <title>Research</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://mgubi.org/docs/research/research.html"/>
+    <id>tag:mgubi.github.io,2023:research/research.tm</id>
+    <updated>2026-12-17T12:01:31Z</updated>
+    <published>2023-05-11T21:05:30Z</published>
+    <summary>Mathematics.</summary>
+  </entry>
+  <entry>
     <title>Vita</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://mgubi.org/docs/curriculum-vitae.html"/>
     <id>tag:mgubi.github.io,2023:curriculum-vitae.tm</id>
-    <updated>2026-12-06T10:08:48Z</updated>
+    <updated>2026-12-06T10:15:53Z</updated>
     <published>2023-04-21T15:36:12Z</published>
     <summary>Things that happened to me, professionally – last updated
     December 2026</summary>
@@ -191,14 +210,6 @@
     <summary>How literate documents can explain the relationships between
     programming languages, with a Scheme/C++ example and a proposal for the
     development of TeXmacs.</summary>
-  </entry>
-  <entry>
-    <title>Research</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://mgubi.org/docs/research/research.html"/>
-    <id>tag:mgubi.github.io,2023:research/research.tm</id>
-    <updated>2026-09-19T00:19:04Z</updated>
-    <published>2023-05-11T21:05:30Z</published>
-    <summary>Mathematics.</summary>
   </entry>
   <entry>
     <title>Seminar on rough paths</title>
